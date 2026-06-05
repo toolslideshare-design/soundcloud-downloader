@@ -1,0 +1,79 @@
+{
+  "description": "Download SoundCloud songs in high-quality MP3 quickly and securely.",
+  "copyright": "© 2026 SoundCloud Downloader",
+  "columns": [
+    {
+      "title": "Tools",
+      "links": [
+        {
+          "label": "SoundCloud Downloader",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy-policy"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/terms-of-service"
+        },
+        {
+          "label": "Disclaimer",
+          "href": "/disclaimer"
+        },
+        {
+          "label": "DMCA",
+          "href": "/dmca"
+        }
+      ]
+    },
+    {
+      "title": "Resources",
+      "links": [
+        {
+          "label": "Blog",
+          "href": "/blog"
+        },
+        {
+          "label": "FAQ",
+          "href": "#faq-heading"
+        }
+      ]
+    }
+  ],
+  "showCopyright": true,
+  "showSocialLinks": true,
+  "socialLinks": [
+    {
+      "label": "Twitter",
+      "href": "https://twitter.com/"
+    },
+    {
+      "label": "GitHub",
+      "href": "https://github.com/"
+    },
+    {
+      "label": "Discord",
+      "href": "https://discord.com/"
+    }
+  ],
+  "updatedAt": "2026-05-30T05:06:37.458Z"
+}

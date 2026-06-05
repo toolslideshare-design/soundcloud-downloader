@@ -1,0 +1,35 @@
+{
+  "items": [
+    {
+      "id": "faq-1",
+      "question": "Is SoundCloud Downloader free to use?",
+      "answer": "Yes. SoundCloud Downloader is completely free. You can convert and download SoundCloud tracks to MP3 without paying anything or creating an account."
+    },
+    {
+      "id": "faq-2",
+      "question": "What audio quality can I download?",
+      "answer": "You can choose between 128 kbps, 256 kbps, and 320 kbps MP3 quality. We recommend 320 kbps for the best listening experience."
+    },
+    {
+      "id": "faq-3",
+      "question": "Do I need to install software?",
+      "answer": "No. SoundCloud Downloader works entirely in your web browser on desktop and mobile — no apps or plugins required."
+    },
+    {
+      "id": "faq-4",
+      "question": "Is it safe to use SoundCloud Downloader?",
+      "answer": "Yes. We do not store your downloaded files on our servers. The conversion and download process is secure and private."
+    },
+    {
+      "id": "faq-5",
+      "question": "Can I download SoundCloud playlists?",
+      "answer": "Playlist downloading is coming soon. For now, you can download individual tracks by pasting each SoundCloud URL."
+    },
+    {
+      "id": "faq-6",
+      "question": "Does it work on mobile devices?",
+      "answer": "Yes. SoundCloud Downloader is fully mobile-friendly and works on iPhone, Android, tablets, and all modern browsers."
+    }
+  ],
+  "updatedAt": "2026-05-29T00:00:00.000Z"
+}

@@ -1,0 +1,44 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+// Production: PostgreSQL (Supabase, Neon). Local dev: SQLite via file:./dev.db
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id              String            @id @default(cuid())
+  name            String
+  email           String            @unique
+  password        String
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  downloadHistory DownloadHistory[]
+  favoriteTracks  FavoriteTrack[]
+}
+
+model DownloadHistory {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  trackUrl   String
+  trackTitle String?
+  createdAt  DateTime @default(now())
+
+  @@index([userId])
+}
+
+model FavoriteTrack {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  trackUrl   String
+  trackTitle String?
+  createdAt  DateTime @default(now())
+
+  @@unique([userId, trackUrl])
+  @@index([userId])
+}

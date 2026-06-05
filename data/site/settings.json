@@ -1,0 +1,15 @@
+{
+  "siteName": "SoundCloud Downloader",
+  "siteUrl": "http://localhost:3000",
+  "logoText": "SoundCloud Downloader",
+  "siteDescription": "Download SoundCloud songs and music in MP3 for free. Fast, high-quality, and easy to use — no registration required.",
+  "footerText": "Download SoundCloud songs in high-quality MP3 quickly and securely.",
+  "contactEmail": "hello@soundcloud-downloader.com",
+  "footerTagline": "Built for music lovers.",
+  "social": {
+    "twitter": "https://twitter.com/",
+    "github": "https://github.com/",
+    "discord": "https://discord.com/"
+  },
+  "updatedAt": "2026-05-29T00:00:00.000Z"
+}

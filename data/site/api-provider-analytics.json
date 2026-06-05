@@ -1,0 +1,29 @@
+{
+  "providers": {
+    "rapidapi": {
+      "totalRequests": 2,
+      "successfulRequests": 1,
+      "failedRequests": 1,
+      "lastUsed": "2026-05-30T13:45:31.853Z",
+      "lastSuccessfulAt": null,
+      "lastTestAt": null,
+      "lastTestSuccess": null,
+      "lastTestResponseTimeMs": null,
+      "averageResponseTimeMs": 0,
+      "successRate": 50
+    },
+    "provider-2": {
+      "totalRequests": 6,
+      "successfulRequests": 6,
+      "failedRequests": 0,
+      "lastUsed": "2026-05-31T14:34:17.703Z",
+      "lastSuccessfulAt": "2026-05-31T14:34:17.703Z",
+      "lastTestAt": null,
+      "lastTestSuccess": null,
+      "lastTestResponseTimeMs": null,
+      "averageResponseTimeMs": 3493,
+      "successRate": 100
+    }
+  },
+  "updatedAt": "2026-05-31T14:34:17.709Z"
+}

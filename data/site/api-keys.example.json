@@ -1,0 +1,11 @@
+{
+  "keys": {
+    "provider-1": {
+      "key": "your-rapidapi-key-here"
+    },
+    "provider-2": {
+      "key": "your-second-provider-key-here"
+    }
+  },
+  "updatedAt": null
+}

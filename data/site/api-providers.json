@@ -1,0 +1,33 @@
+{
+  "providers": [
+    {
+      "id": "provider-2",
+      "name": "SoundCloud Scraper and Downloader API",
+      "enabled": true,
+      "priority": 1,
+      "providerType": "rapidapi",
+      "baseUrl": "https://soundcloud-scraper-and-downloader-api.p.rapidapi.com/sc/track/direct",
+      "method": "GET",
+      "host": "soundcloud-scraper-and-downloader-api.p.rapidapi.com",
+      "defaultExtension": "mp3",
+      "defaultBitrate": "128",
+      "authStyle": "rapidapi",
+      "adapterId": "rapidapi-scraper"
+    },
+    {
+      "id": "rapidapi",
+      "name": "RapidAPI Provider A",
+      "enabled": true,
+      "priority": 2,
+      "providerType": "rapidapi",
+      "baseUrl": "https://soundcloud-downloader8.p.rapidapi.com/api/tracks/download",
+      "method": "POST",
+      "host": "soundcloud-downloader8.p.rapidapi.com",
+      "defaultExtension": "mp3",
+      "defaultBitrate": "320",
+      "authStyle": "rapidapi",
+      "adapterId": "rapidapi-downloader8"
+    }
+  ],
+  "updatedAt": "2026-05-30T13:58:32.591Z"
+}

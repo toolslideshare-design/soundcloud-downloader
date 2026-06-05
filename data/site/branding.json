@@ -1,0 +1,11 @@
+{
+  "siteName": "SoundCloud Downloader",
+  "logoText": "SoundCloud Downloader",
+  "themeColor": "#ff6b00",
+  "favicon": "/branding/favicon-32x32.png",
+  "faviconSource": "/branding/favicon-source.png",
+  "faviconWarning": "Full artwork may be too detailed for tabs. Tab sizes (16×16, 32×32) use a simplified SC badge automatically.",
+  "headerLogo": "",
+  "footerLogo": "",
+  "updatedAt": "2026-05-31T05:02:42.671Z"
+}

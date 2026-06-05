@@ -1,0 +1,16 @@
+{
+  "providerName": "RapidAPI",
+  "providerType": "rapidapi",
+  "baseUrl": "https://soundcloud-downloader8.p.rapidapi.com/api/tracks/download",
+  "method": "POST",
+  "host": "soundcloud-downloader8.p.rapidapi.com",
+  "defaultExtension": "mp3",
+  "defaultBitrate": "320",
+  "enabled": true,
+  "authStyle": "rapidapi",
+  "failover": {
+    "enabled": false,
+    "backup": null
+  },
+  "updatedAt": "2026-05-30T00:00:00.000Z"
+}

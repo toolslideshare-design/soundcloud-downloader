@@ -1,0 +1,191 @@
+{
+  "hero": {
+    "h1": "Download SoundCloud Songs and Music",
+    "badge": "Free • Fast • Unlimited",
+    "intro": "Download SoundCloud tracks instantly in high-quality MP3 format. Paste any SoundCloud track URL and get high-quality audio files instantly — fast, free, and easy to use.",
+    "inputPlaceholder": "Paste SoundCloud track URL here…",
+    "pasteLabel": "Paste",
+    "downloadLabel": "Download"
+  },
+  "trustBadges": [
+    "High Quality MP3",
+    "No Registration",
+    "Unlimited Downloads",
+    "Mobile Friendly",
+    "Fast Processing"
+  ],
+  "audioQuality": {
+    "h2": "Choose Your Audio Quality",
+    "options": [
+      {
+        "kbps": 128,
+        "label": "128 kbps",
+        "description": "Smaller file size, suitable for casual listening.",
+        "highlighted": false
+      },
+      {
+        "kbps": 256,
+        "label": "256 kbps",
+        "description": "Balanced quality and file size for everyday use.",
+        "highlighted": false
+      },
+      {
+        "kbps": 320,
+        "label": "320 kbps",
+        "description": "Best quality — recommended for music and audiophiles.",
+        "highlighted": true
+      }
+    ]
+  },
+  "blocks": [
+    {
+      "id": "50e8fe54-9794-4ef7-aa66-7e065cf5d27a",
+      "type": "h2",
+      "content": "What Is SoundCloud Downloader?"
+    },
+    {
+      "id": "70b0bf67-cdd1-4f21-bb50-b9f6033ecd9f",
+      "type": "paragraph",
+      "content": "Music platforms have changed the way people listen. Before you listen to your favourite songs on YouTube and other platforms. Downloading and listening to them offline was also not possible. At that time, the platform called Soundcloud was launched. People start listing music on it in MP3 format. An easier way to listen to music, but still can't play your favourite song offline. We created a tool to solve your offline listening and downloading of music from SoundCloud to your device. Our Soundcloud downloader will help you to download any song, album, artist, or playlist in high-quality MP3 format. Quit paying monthly subscription amounts to these platforms and download all songs on your mobile for free with SoundCloud Downloader.\n"
+    },
+    {
+      "id": "c3d9ebb9-7c57-419a-8b64-6141044b3f92",
+      "type": "h2",
+      "content": "SoundCloud Downloader Features"
+    },
+    {
+      "id": "9479cddb-365d-4c88-9e61-4227435a3649",
+      "type": "featureGrid",
+      "items": [
+        {
+          "title": "High-Quality MP3 Conversion",
+          "description": "Convert SoundCloud tracks to MP3 with crisp, clear audio up to 320 kbps."
+        },
+        {
+          "title": "Free & Fast Downloads",
+          "description": "Download songs in seconds with no fees, subscriptions, or hidden costs."
+        },
+        {
+          "title": "Unlimited Use",
+          "description": "Download as many tracks as you need — no daily limits or caps."
+        },
+        {
+          "title": "Safe & Secure",
+          "description": "We do not store your files. Downloads happen directly in your browser."
+        },
+        {
+          "title": "Ad-Free Experience",
+          "description": "A clean interface focused on downloading — no intrusive pop-ups."
+        },
+        {
+          "title": "Easy To Use Interface",
+          "description": "Paste a link, pick a quality, and download. No technical skills required."
+        },
+        {
+          "title": "Choose Your Audio Quality",
+          "description": "Select 128, 256, or 320 kbps to balance file size and sound quality."
+        }
+      ]
+    },
+    {
+      "id": "6fcccb4a-0a08-41a7-8468-b5743da5c2cb",
+      "type": "h2",
+      "content": "How to Convert SoundCloud to MP3 for Free"
+    },
+    {
+      "id": "e498542a-492e-47fb-a6a1-ba73e4d3c65b",
+      "type": "steps",
+      "steps": [
+        {
+          "title": "Find Your Track",
+          "description": "Open SoundCloud and locate the song, remix, or podcast you want to download.",
+          "icon": "search"
+        },
+        {
+          "title": "Copy URL",
+          "description": "Copy the track link from your browser address bar or the Share menu.",
+          "icon": "copy"
+        },
+        {
+          "title": "Paste URL",
+          "description": "Paste the SoundCloud link into the input field on this page.",
+          "icon": "clipboard"
+        },
+        {
+          "title": "Select Quality",
+          "description": "Choose your preferred MP3 bitrate — 128, 256, or 320 kbps.",
+          "icon": "sliders"
+        },
+        {
+          "title": "Download",
+          "description": "Click Download and save the MP3 file to your device instantly.",
+          "icon": "download"
+        }
+      ]
+    },
+    {
+      "id": "aec66117-583c-4e66-8778-974560e7c565",
+      "type": "h2",
+      "content": "Choose Your Audio Quality"
+    },
+    {
+      "id": "497444c2-5665-4165-abdd-3e631a0b717b",
+      "type": "table",
+      "headers": [
+        "Quality",
+        "Description"
+      ],
+      "rows": [
+        [
+          "128 kbps",
+          "Smaller file size, suitable for casual listening."
+        ],
+        [
+          "256 kbps",
+          "Balanced quality and file size for everyday use."
+        ],
+        [
+          "320 kbps",
+          "Best quality — recommended for music and audiophiles."
+        ]
+      ]
+    },
+    {
+      "id": "a4e876ea-a9b4-485e-a8bb-b15a06758479",
+      "type": "h2",
+      "content": "SoundCloud to MP3 Playlists"
+    },
+    {
+      "id": "e6c2eba9-74d2-4377-800e-fe1cec72e7ba",
+      "type": "paragraph",
+      "content": "Download entire SoundCloud playlists as MP3 files and save your favorite collections in one go. Perfect for DJs, curators, and anyone who wants offline access to full album or mix sets."
+    },
+    {
+      "id": "1d851f8a-a83d-4eec-8e3b-0d9db57ae224",
+      "type": "paragraph",
+      "content": "Playlist downloading is currently in development. Single-track downloads are available now — paste a track URL above to get started."
+    },
+    {
+      "id": "3031c6a0-705c-4ed0-aa73-b20a2493eb11",
+      "type": "faq",
+      "heading": "Frequently Asked Questions",
+      "items": []
+    },
+    {
+      "id": "442e574a-5afd-4326-a66c-ef90b2b500da",
+      "type": "h2",
+      "content": "Start Downloading SoundCloud Music Today"
+    },
+    {
+      "id": "1e59763a-bbe0-403b-94ec-faa0e4af6508",
+      "type": "paragraph",
+      "content": "SoundCloud Downloader gives you a fast, free, and reliable way to save SoundCloud songs as high-quality MP3 files. Paste your link above, choose your bitrate, and download in seconds."
+    },
+    {
+      "id": "7aee78ef-0fb9-4a3b-9614-40f88fd377a3",
+      "type": "paragraph",
+      "content": "Whether you are saving a favorite track for offline listening or building a personal music library, our tool is designed to deliver a premium experience on every device. Try it now — no sign-up required."
+    }
+  ],
+  "updatedAt": "2026-06-01T06:24:49.586Z"
+}

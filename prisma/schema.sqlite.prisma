@@ -1,0 +1,43 @@
+// Local development with SQLite (optional). Use: prisma generate --schema=prisma/schema.sqlite.prisma
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id              String            @id @default(cuid())
+  name            String
+  email           String            @unique
+  password        String
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  downloadHistory DownloadHistory[]
+  favoriteTracks  FavoriteTrack[]
+}
+
+model DownloadHistory {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  trackUrl   String
+  trackTitle String?
+  createdAt  DateTime @default(now())
+
+  @@index([userId])
+}
+
+model FavoriteTrack {
+  id         String   @id @default(cuid())
+  userId     String
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  trackUrl   String
+  trackTitle String?
+  createdAt  DateTime @default(now())
+
+  @@unique([userId, trackUrl])
+  @@index([userId])
+}
